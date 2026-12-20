@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap');
+
+:root {
+  --tone-1: #1d356d;
+  --tone-2: #52366f;
+  --tone-3: #86396e;
+  --tone-4: #c23e73;
+  --font-body: 'DM Sans', 'Segoe UI', sans-serif;
+  --font-display: 'Sora', 'Segoe UI', sans-serif;
+}
+
+:root[data-theme='light'] {
+  --page-bg: radial-gradient(circle at 20% 20%, rgba(134, 57, 110, 0.16), transparent 40%),
+    radial-gradient(circle at 80% 10%, rgba(194, 62, 115, 0.2), transparent 45%),
+    #f6f7fb;
+  --card-bg: rgba(255, 255, 255, 0.94);
+  --border-soft: rgba(29, 53, 109, 0.16);
+  --headline: #1d356d;
+  --role-text: #86396e;
+  --muted-text: #4a5876;
+  --chip-bg: rgba(29, 53, 109, 0.08);
+  --chip-border: rgba(82, 54, 111, 0.22);
+  --chip-text: #1d356d;
+  --avatar-bg: linear-gradient(130deg, rgba(194, 62, 115, 0.16), rgba(29, 53, 109, 0.16));
+  --card-shadow: 0 18px 48px rgba(29, 53, 109, 0.18);
+}
+
+:root[data-theme='dark'] {
+  --page-bg: radial-gradient(circle at 20% 20%, rgba(194, 62, 115, 0.2), transparent 40%),
+    radial-gradient(circle at 80% 10%, rgba(82, 54, 111, 0.3), transparent 45%),
+    #0f1730;
+  --card-bg: rgba(16, 23, 42, 0.88);
+  --border-soft: rgba(194, 62, 115, 0.35);
+  --headline: #eef4ff;
+  --role-text: #f1accb;
+  --muted-text: #c5d0ec;
+  --chip-bg: rgba(194, 62, 115, 0.16);
+  --chip-border: rgba(194, 62, 115, 0.45);
+  --chip-text: #f7d8e6;
+  --avatar-bg: linear-gradient(130deg, rgba(194, 62, 115, 0.26), rgba(29, 53, 109, 0.32));
+  --card-shadow: 0 18px 48px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--page-bg);
+  color: var(--headline);
+  line-height: 1.4;
+}
+
+#root {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 1.3rem 0;
+}

@@ -1,0 +1,143 @@
+%-------------------------------------------------------------------------
+% Ritik Kumar: CV (one page). Compile with pdflatex (no special fonts/icons needed).
+% TODO: replace the four href targets in the header with your real links.
+%-------------------------------------------------------------------------
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{hyperref}
+
+\pagestyle{empty}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Margins
+\addtolength{\oddsidemargin}{-0.55in}
+\addtolength{\evensidemargin}{-0.55in}
+\addtolength{\textwidth}{1.1in}
+\addtolength{\topmargin}{-0.6in}
+\addtolength{\textheight}{1.2in}
+
+% Section style
+\titleformat{\section}{\vspace{-6pt}\scshape\raggedright\large}{}{0em}{}[\color{black}\titlerule\vspace{-5pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1 \vspace{-2pt}}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+  \begin{tabular*}{0.99\textwidth}[t]{l@{\extracolsep{\fill}}r}
+    \textbf{#1} & #2 \\
+    \textit{\small #3} & \textit{\small #4} \\
+  \end{tabular*}\vspace{-6pt}
+}
+\renewcommand\labelitemi{\textendash}
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in, itemsep=0pt, topsep=1pt, parsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    {\Huge \scshape Ritik Kumar} \\ \vspace{0pt}
+    Ranchi, Jharkhand ~$|$~ Open to Relocation / Remote \\ \vspace{-1pt}
+    \small \raisebox{-0.1\height}\faPhone\ \underline{+91-7250280782} ~ \href{mailto:rk0602541@gmail.com}{\raisebox{-0.2\height}\faEnvelope\  \underline{ritik.kumar}} ~ 
+    \href{https://www.linkedin.com/in/ritik5148/}{\raisebox{-0.2\height}\faLinkedin\ \underline{Ritik-Kumar}}
+    ~ 
+    \href{https://leetcode.com/u/rk0602541/}{%
+  \raisebox{-0.2\height}{\includegraphics[height=0.5cm]{leetcode.png}} \underline{rk0602541}}
+~ 
+    \href{https://github.com/ritik5148}{%
+  \raisebox{-0.2\height}{\includegraphics[height=0.4cm]{github.png}} \underline{ritik5148}}
+\end{center}
+
+%-----------SUMMARY-----------
+\section{Summary}
+\small{Full-Stack Software Engineer building production React/TypeScript applications, Node.js/Express backends, and AI-powered RAG systems with Python, FastAPI, and LangChain. Strong track record of performance optimization (build-tool migrations, bundle size and disk usage reduction), micro-frontend architectures, interactive 3D/video-heavy web experiences, and end-to-end LLM pipelines. Targeting Full-Stack / Frontend / AI-Enabled SDE roles.}
+
+%-----------EDUCATION-----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Indian Institute Of Technology-Hyderabad}{2020 -- 2024}
+    {Bachelor Of Technology In Materials Science and Metallurgical Engineering -- 7.42 CGPA}{}
+\resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Tescra Software Pvt. Ltd.}{Oct 2024 -- Present}
+    {Software Engineer}{Remote}
+    \resumeItemListStart
+      \resumeItem{Built and scaled the \textbf{React/TypeScript frontend} of an \textbf{AI-driven recruitment platform}: job posting flows, assessment screens, and AI-powered interview rounds, contributing to a 10\% gain in selection accuracy and 20\% in hiring efficiency.}
+      \resumeItem{Developed \textbf{frontend interfaces for the entire recruitment lifecycle}, from job creation to candidate progress tracking, and reducing manual intervention across all stages.}
+      \resumeItem{Engineered a master/slave \textbf{video synchronization architecture} (drift correction, reusable \texttt{RecordingPlayer} and \texttt{FullscreenPlayer} components) using custom hooks, resolving critical \textbf{iOS Safari} playback issues (user-activation gesture chains, playsinline handling) in the AI interview review flow.}
+      \resumeItem{Migrated Admin server-state workflows from Redux thunks to feature-colocated \textbf{TanStack Query} APIs and hooks, adding parameterized caching, stale-aware focus refetching, intent-based prefetching, parallel data loading, and optimistic updates with rollback and error feedback.}
+      \resumeItem{Implemented \textbf{plan management features} allowing users to view, upgrade, or downgrade subscriptions, enhancing overall user experience.}
+      \resumeItem{Migrated frontend build from \textbf{Webpack to Vite} and adopted \textbf{PNPM}, reducing build time by 35\% and disk usage by 50\%.}
+      \resumeItem{Introduced Test-Driven Development with \textbf{Jest}, cutting production issues by 50\% and improving code reliability.}
+      \resumeItem{Migrated from React to \textbf{Preact}, created a \textbf{reusable component library}, unified the design system, and helped scale the product from MVC to a production-ready version.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {DayTape: AI Video Journal with RAG (Self-Initiated Standalone Prototype)}{2026 -- Present}
+    {Independent project, designed and built solo end to end}{Remote}
+    \resumeItemListStart
+      \resumeItem{Independently designed and built a working prototype of a \textbf{full-stack, AI-powered product}: users record daily video entries and ask natural-language questions about their own past, answered by a \textbf{RAG assistant} with source citations that link back to the original entries.}
+      \resumeItem{\textbf{Frontend:} React + TypeScript + Vite SPA with \textbf{Redux Toolkit}, Material UI, and Tailwind CSS; custom \texttt{useVideoRecorder} hook (MediaRecorder API) for in-browser recording, calendar/flashback views, and an Ask chat interface; axios interceptors with single-flight silent token refresh and protected routes.}
+      \resumeItem{\textbf{Backend:} Node.js + Express + MongoDB REST API with \textbf{JWT access tokens and httpOnly refresh-token rotation} (hashed storage, reuse detection), rate limiting, multer + \textbf{Cloudinary} video storage, and per-user ownership on every entry.}
+      \resumeItem{\textbf{ML / RAG pipeline:} Python service using \textbf{LangChain}, Gemini API (video transcription, embeddings, grounded chat), and \textbf{Chroma Cloud}: loaders, \texttt{RecursiveCharacterTextSplitter} (500-char chunks), idempotent re-indexing, and strict \textbf{per-user \texttt{user\_id} metadata filtering} verified by offline isolation tests.}
+      \resumeItem{\textbf{Service layer:} exposing the pipeline as an internal \textbf{FastAPI} microservice (async \texttt{/ingest}, \texttt{/query}, vector cleanup endpoints) secured with a shared-secret header, orchestrated by the Node API.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {StoryLinez}{Sept 2024 -- Dec 2024}
+    {FullStack Developer -- Freelancing}{Remote}
+    \resumeItemListStart
+      \resumeItem{Designed \textbf{200+ ad templates} and product \textbf{wireframes} in Figma, focusing on visual consistency and user-friendly design.}
+      \resumeItem{Developed the \textbf{frontend} from scratch using React.js and Tailwind CSS, implementing responsive UI, routing, and pagination for smooth navigation.}
+      \resumeItem{\textbf{Rendered dynamic JSX components} by fetching backend data, enabling real-time updates and interactive features.}
+      \resumeItem{Built modular components using \textbf{React hooks}, improving code efficiency, and collaborated on GitHub for version control.}
+    \resumeItemListEnd
+
+  \resumeSubheading
+    {Aviac Technologies Pvt. Ltd.}{June 2023 -- August 2023}
+    {Web Developer Intern}{Remote}
+    \resumeItemListStart
+      \resumeItem{Developed two immersive \textbf{3D websites} using \textbf{React Three Fiber, React Three Drei, and Lamina}, integrating .glb models via gltfjsx and implementing scroll-based animations with \textbf{GSAP} and React hooks like \texttt{useLayoutEffect} and \texttt{useRef}.}
+      \resumeItem{Implemented interactive model behavior using \textbf{OrbitControls and getAzimuthalAngle} to trigger JSX content based on camera angle during horizontal drag, leveraging \textbf{useFrame, useState}, and dynamic angle detection to enhance user engagement.}
+    \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-----------SKILLS-----------
+\section{Skills}
+\begin{itemize}[leftmargin=0.1in, label={}]
+  \small{\item{
+    \textbf{Programming Languages:} C/C++, Python, JavaScript, TypeScript, HTML, CSS, SCSS. \\
+    \textbf{Frontend \& 3D:} ReactJS, Preact, Redux Toolkit, ThreeJS, React Three Fiber, TailwindCSS, Material UI, Framer Motion, Bootstrap, Jest. \\
+    \textbf{Backend \& AI / ML:} Node.js, Express.js, FastAPI, LangChain, RAG (Retrieval-Augmented Generation), Gemini API, ChromaDB (Chroma Cloud), MongoDB, Mongoose, Cloudinary. \\
+    \textbf{Build Tools \& Architecture:} Vite, Webpack, PNPM, REST APIs, JWT Authentication. \\
+    \textbf{Tools \& Fundamentals:} Git, Azure, Unix CLI, OOP, DBMS, Data Structures \& Algorithms.
+  }}
+\end{itemize}
+
+\end{document}
